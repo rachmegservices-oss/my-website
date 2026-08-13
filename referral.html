@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Request a Referral | Greater Heights ABA Services</title>
+<meta name="description" content="Submit an online referral request to start ABA services with Greater Heights ABA Services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,560;9..144,650&family=Inter:wght@400;500;600;650;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="#1F4A43"/>
+        <path d="M9 26L16 18L21 22L31 10" stroke="#E2A23B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5.2"/>
+        <circle cx="9" cy="26" r="2.2" fill="#E2A23B"/>
+        <circle cx="31" cy="10" r="2.2" fill="#E2A23B"/>
+      </svg>
+      <span class="brand-word">Greater Heights<small>ABA Services</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="insurance.html">Insurance</a></li>
+      <li><a href="referral.html" class="active">Referral</a></li>
+      <li><a href="careers.html">Careers</a></li>
+      <li><a href="resources.html">Parent Resources</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="referral.html">Request a Referral</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="page-hero" style="padding-bottom:40px;">
+    <div class="container">
+      <p class="eyebrow" style="color:#E2A23B;">Referral</p>
+      <h1>Request a referral</h1>
+      <p>Whether you're a parent, physician, therapist, or school professional, this form starts the intake process. Our team typically responds within two business days.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:40px;">
+    <div class="container">
+      <div class="grid grid-2" style="gap:48px; align-items:flex-start;">
+
+        <div class="form-card">
+          <form data-demo-form data-success-target="form-success" novalidate>
+
+            <fieldset>
+              <legend>Referral source</legend>
+              <div class="field">
+                <label for="ref-source">I am submitting this referral as a</label>
+                <select id="ref-source" name="referral_source" required>
+                  <option value="">Select one</option>
+                  <option>Parent / Guardian</option>
+                  <option>Physician</option>
+                  <option>School Professional</option>
+                  <option>Therapist / Other Provider</option>
+                  <option>Insurance Case Manager</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="ref-name">Your full name</label>
+                  <input type="text" id="ref-name" name="referrer_name" required>
+                </div>
+                <div class="field">
+                  <label for="ref-relationship">Relationship to child</label>
+                  <input type="text" id="ref-relationship" name="relationship" placeholder="e.g. Mother, Pediatrician">
+                </div>
+                <div class="field">
+                  <label for="ref-phone">Your phone number</label>
+                  <input type="tel" id="ref-phone" name="referrer_phone" required>
+                </div>
+                <div class="field">
+                  <label for="ref-email">Your email</label>
+                  <input type="email" id="ref-email" name="referrer_email" required>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Child information</legend>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="child-name">Child's full name</label>
+                  <input type="text" id="child-name" name="child_name" required>
+                </div>
+                <div class="field">
+                  <label for="child-dob">Child's date of birth</label>
+                  <input type="date" id="child-dob" name="child_dob" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="diagnosis">Diagnosis status <span class="hint">(if known)</span></label>
+                <select id="diagnosis" name="diagnosis_status">
+                  <option value="">Select one</option>
+                  <option>Formally diagnosed with autism spectrum disorder</option>
+                  <option>Diagnosis in progress</option>
+                  <option>Not yet evaluated</option>
+                  <option>Other developmental diagnosis</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="setting">Preferred therapy setting</label>
+                <select id="setting" name="preferred_setting">
+                  <option value="">Select one</option>
+                  <option>In-home</option>
+                  <option>Center-based</option>
+                  <option>School-based</option>
+                  <option>No preference / not sure</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Insurance</legend>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="ins-provider">Insurance provider <span class="hint">(optional)</span></label>
+                  <input type="text" id="ins-provider" name="insurance_provider">
+                </div>
+                <div class="field">
+                  <label for="ins-id">Member ID <span class="hint">(optional)</span></label>
+                  <input type="text" id="ins-id" name="member_id">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Additional details</legend>
+              <div class="field">
+                <label for="notes">Anything else we should know?</label>
+                <textarea id="notes" name="notes" rows="4" placeholder="Current concerns, prior services, school information, scheduling constraints, etc."></textarea>
+              </div>
+              <label class="checkbox-row">
+                <input type="checkbox" required>
+                I consent to be contacted by Greater Heights ABA Services regarding this referral.
+              </label>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary btn-block">Submit Referral Request</button>
+            <p class="form-note">This form is a front-end demonstration only &mdash; no data is transmitted yet. Connect it to your intake system or a secure form processor before launch.</p>
+          </form>
+
+          <div id="form-success" tabindex="-1">
+            <h3>Referral received &mdash; thank you</h3>
+            <p>Our intake team will review this information and reach out within two business days. If your child's needs are urgent, please call us directly at <span class="placeholder-note">[Clinic Phone]</span>.</p>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card" style="background:var(--paper-alt); border:none; margin-bottom:24px;">
+            <h3>What happens next?</h3>
+            <ol class="milestones" style="margin-top:24px;">
+              <li><span class="dot">1</span><h3 style="font-size:1rem;">We review your referral</h3><p>Our intake team confirms details within two business days.</p></li>
+              <li><span class="dot">2</span><h3 style="font-size:1rem;">We verify insurance</h3><p>We'll check coverage or discuss private-pay options with you.</p></li>
+              <li><span class="dot">3</span><h3 style="font-size:1rem;">We schedule an assessment</h3><p>A BCBA meets your child to build their individualized plan.</p></li>
+            </ol>
+          </div>
+          <div class="card">
+            <h3>Prefer to talk it through first?</h3>
+            <p>Call or email our intake team &mdash; we're happy to answer questions before you submit anything.</p>
+            <p style="margin-bottom:0;"><span class="placeholder-note">[Clinic Phone]</span><br><span class="placeholder-note">[Clinic Email]</span></p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" style="margin-bottom:14px;">
+          <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="19" fill="#E2A23B"/>
+            <path d="M9 26L16 18L21 22L31 10" stroke="#16342F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 5.2"/>
+            <circle cx="9" cy="26" r="2.2" fill="#16342F"/>
+            <circle cx="31" cy="10" r="2.2" fill="#16342F"/>
+          </svg>
+          <span class="brand-word" style="color:#FBFAF6;">Greater Heights<small style="color:#7FA391;">ABA Services</small></span>
+        </a>
+        <p>Center-based and in-home ABA therapy helping children build skills, confidence, and connection &mdash; one milestone at a time.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="insurance.html">Insurance</a></li>
+          <li><a href="careers.html">Careers</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Families</h4>
+        <ul>
+          <li><a href="referral.html">Request a Referral</a></li>
+          <li><a href="resources.html">Parent Resources</a></li>
+          <li><a href="contact.html">Intake Form</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><span class="placeholder-note">[Clinic Phone]</span></li>
+          <li><span class="placeholder-note">[Clinic Email]</span></li>
+          <li><span class="placeholder-note">[Clinic Address]</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Greater Heights ABA Services, LLC. All rights reserved.</span>
+      <span><a href="contact.html">Contact</a> &middot; <a href="careers.html">Careers</a> &middot; <span class="placeholder-note">Privacy Policy &mdash; add before launch</span></span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
